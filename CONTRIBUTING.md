@@ -1,6 +1,6 @@
 # Contributing
 
-## Ground rules
+##rules
 
 - Keep changes small and easy to review.
 - Only test on systems you own or have explicit permission to test.
